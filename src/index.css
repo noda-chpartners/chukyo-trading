@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-body: 'Noto Sans JP', system-ui, sans-serif;
+    --font-heading: 'Noto Serif JP', 'Hiragino Mincho ProN', 'Yu Mincho', serif;
+    --font-display: 'Noto Serif JP', 'Hiragino Mincho ProN', 'Yu Mincho', serif;
+    }
+
+    @layer components {
+  .site-container {
+    @apply w-full max-w-7xl mx-auto px-2 md:px-6 lg:px-5;
+  }
+}
+
+  html {
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+    font-family: var(--font-body);
+    background-color: #0d1526;
+    color: #f7f9fc;
+  }
+}
+
+/* Honeypot field for form anti-spam */
+.form-honeypot {
+  position: absolute;
+  left: -9999px;
+  top: -9999px;
+  opacity: 0;
+  pointer-events: none;
+}
