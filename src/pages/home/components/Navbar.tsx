@@ -25,7 +25,7 @@ export default function Navbar() {
   return (
     <nav
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled
-          ? "bg-background-100/95 backdrop-blur-md border-b border-background-300/30"
+          ? "bg-background-100/95 backdrop-blur-md border-b border-accent-300/20"
           : "bg-transparent"
         }`}
     >

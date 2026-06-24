@@ -42,31 +42,31 @@ export const reasons = [
   {
     id: 2,
     title: "全国対応",
-    description: "日本全国どこでも買取対応いたします。",
+    description: "日本全国どこでも\n買取対応いたします。",
     icon: "ri-map-pin-line",
   },
   {
     id: 3,
     title: "豊富な輸出実績",
-    description: "世界各国への輸出実績が豊富にございます。",
+    description: "世界各国への輸出実績が\n豊富にございます。",
     icon: "ri-global-line",
   },
   {
     id: 4,
     title: "車・重機に強い",
-    description: "単両から重機・機械類まで幅広く対応可能。",
+    description: "単両から重機・機械類まで\n幅広く対応可能。",
     icon: "ri-car-washing-line",
   },
   {
     id: 5,
     title: "安心査定",
-    description: "無料査定・即日対応で安心の取引をお約束。",
+    description: "無料査定・即日対応で\n安心の取引をお約束。",
     icon: "ri-file-list-3-line",
   },
   {
     id: 6,
     title: "LINEで簡単相談",
-    description: "写真を送るだけで簡単に査定できます。",
+    description: "写真を送るだけで\n簡単に査定できます。",
     icon: "ri-chat-1-line",
   },
 ];

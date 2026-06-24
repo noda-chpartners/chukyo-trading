@@ -33,7 +33,7 @@ export default function Contact() {
             <p className="text-primary-400 text-sm">CONTACT US</p>
 
             <p className="text-foreground-400 text-base md:text-lg max-w-2xl mx-auto mt-4">
-              24時間受付中。まずはお気軽にご相談ください。
+              24時間受付中。<br />まずはお気軽にご相談ください。
             </p>
           </div>
 
