@@ -1,6 +1,7 @@
 import { companyInfo } from "@/mocks/home";
 import { useScrollAnimation } from "@/hooks/useScrollAnimation";
 
+
 export default function Company() {
   const { ref: leftRef, isVisible: leftVisible } = useScrollAnimation();
   const { ref: rightRef, isVisible: rightVisible } = useScrollAnimation();
@@ -24,17 +25,18 @@ export default function Company() {
             <p className="text-primary-400 text-sm">COMPANY PROFILE</p>
           </div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-start">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-stretch">
+            {/* 左側：会社情報 */}
             <div
               ref={leftRef}
-              className={`bg-background-200 border border-background-300/30 rounded-xl p-6 md:p-8 lg:p-10 transition-all duration-700 ${
+              className={`bg-background-200 border border-background-300/30 rounded-xl p-6 md:p-8 lg:p-10 transition-all duration-700 h-full ${
                 leftVisible ? "opacity-100 translate-x-0" : "opacity-0 -translate-x-6"
               }`}
             >
               <div className="space-y-6">
                 <div className="border-b border-background-300/30 pb-6">
                   <h3 className="text-foreground-500 text-sm font-medium mb-2">会社名</h3>
-                  <p className="text-foreground-50 text-lg font-bold">{companyInfo.name}</p>
+                  <p className="text-foreground-50 text-lg">{companyInfo.name}</p>
                   <p className="text-foreground-600 text-sm">{companyInfo.englishName}</p>
                 </div>
 
@@ -61,49 +63,31 @@ export default function Company() {
                 <div className="grid grid-cols-2 gap-4">
                   <div>
                     <h3 className="text-foreground-500 text-sm font-medium mb-2">営業時間</h3>
-                    <p className="text-foreground-50 text-base font-bold">{companyInfo.hours}</p>
+                    <p className="text-foreground-50 text-lg ">{companyInfo.hours}</p>
                   </div>
                   <div>
                     <h3 className="text-foreground-500 text-sm font-medium mb-2">定休日</h3>
-                    <p className="text-foreground-50 text-base font-bold">{companyInfo.holiday}</p>
+                    <p className="text-foreground-50 text-lg ">{companyInfo.holiday}</p>
                   </div>
                 </div>
               </div>
             </div>
 
+            {/* 右側：Googleマップ */}
             <div
               ref={rightRef}
-              className={`space-y-6 transition-all duration-700 ${
+              className={`w-full min-h-[300px] md:min-h-[400px] rounded-xl overflow-hidden border border-background-300/30 transition-all duration-700 ${
                 rightVisible ? "opacity-100 translate-x-0" : "opacity-0 translate-x-6"
               }`}
             >
-              <div className="bg-background-200 border border-background-300/30 rounded-xl p-6 md:p-8">
-                <h3 className="text-foreground-50 text-xl font-bold mb-4">代表メッセージ</h3>
-                <p className="text-foreground-400 text-sm md:text-base leading-relaxed">
-                  {companyInfo.description}
-                </p>
-                <div className="mt-6 pt-6 border-t border-background-300/30">
-                  <p className="text-foreground-500 text-sm font-bold">
-                    {companyInfo.representative}
-                  </p>
-                </div>
-              </div>
-
-              <div className="bg-primary-500/10 border border-primary-500/20 rounded-xl p-6 md:p-8">
-                <div className="flex items-center gap-3 mb-4">
-                  <div className="w-12 h-12 rounded-full bg-primary-500 flex items-center justify-center">
-                    <i className="ri-customer-service-2-line text-background-50 text-xl"></i>
-                  </div>
-                  <div>
-                    <h3 className="text-foreground-50 text-lg font-bold">24時間受付中</h3>
-                    <p className="text-foreground-600 text-sm">いつでもお気軽にご連絡ください</p>
-                  </div>
-                </div>
-                <p className="text-foreground-500 text-sm leading-relaxed">
-                  お客様のご都合に合わせて対応いたします。深夜・早朝でもご相談可能です。
-                  まずはお気軽にお問い合わせください。
-                </p>
-              </div>
+              
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3264.3434657101793!2d136.84577769999999!3d35.098133499999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6003798c1af6050b%3A0x930d583728258df2!2sChukyo%20Trading%20Co.%2C%20Ltd.!5e0!3m2!1sen!2sjp!4v1782265770137!5m2!1sen!2sjp"
+                className="w-full h-full border-0"
+                allowFullScreen={true}
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+              ></iframe>
             </div>
           </div>
         </div>

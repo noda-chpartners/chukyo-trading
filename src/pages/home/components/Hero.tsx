@@ -1,7 +1,7 @@
 import { companyInfo, heroImages } from "@/mocks/home";
 import hero from "@/assets/hero.png";
 import heromb from "@/assets/heromb.png";
-import plug from "@/assets/plus.png";
+import plus from "@/assets/plus.png";
 
 export default function Hero() {
   return (
@@ -52,7 +52,7 @@ export default function Hero() {
                 </a>
               </div>
             </div>
-            <img src={plug} alt="" className="absolute -bottom-12 right-0 hidden md:block z-10 w-40 md:w-40 lg:w-52" />
+            <img src={plus} alt="" className="absolute -bottom-24 right-0 hidden md:block z-10 w-40 md:w-40 lg:w-52" />
           </div>
         </div>
       </div>
