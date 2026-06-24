@@ -11,7 +11,7 @@ export default function Hero() {
         <img
           src={hero}
           alt="車両輸送トラック"
-          className="hidden md:block w-full h-full object-cover object-top"
+          className="hidden md:block w-full h-full object-cover object-center"
         />
         <img
           src={heromb}
